@@ -26,7 +26,7 @@ Personal notes for the Cisco Networking Academy Introduction to Cybersecurity co
 ## Course Structure & Notes
 
 | Module | Title | Link |
-|--------|-------||-------|
+|--------|-------|-------|
 | 1 | Introduction to Cybersecurity | _Coming soon_ |
 | 2 | Attacks, Concepts and Techniques | _Coming soon_ |
 | 3 | Protecting your Data and Privacy | _Coming soon_ |
