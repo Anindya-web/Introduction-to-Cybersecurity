@@ -49,3 +49,20 @@
   - Advertisers → Targeted Advertising (Shopping Habits), govt. surveillance
   - Search engines & Social media → Phone, geolocation, religious belief → Specific Narrative Push. 
   - Website → cookies (track online activities)
+
+
+# 1.2 Organizational Data
+
+## Traditional Data
+| Type | Details |
+|---|---|
+| Transactional data | Buying and selling details<br> Production activities<br> Information related to employment decisions |
+| Intellectual property | Patents<br> Trademarks<br> New product plans |
+| Financial data | Income statements<br> Balance sheets<br> Cash flow statements |
+
+## Internet of Things (IoT) and Big Data
+- Network of physical objects (sensors, thermostats, etc.)
+- Connected to the internet
+- Collect and share data
+- Cloud helps to store data
+- The whole cycle creates a new field: Big Data
