@@ -66,3 +66,56 @@
 - Collect and share data
 - Cloud helps to store data
 - The whole cycle creates a new field: Big Data
+
+# The McCumber Cube
+## Overview
+- John McCumber (1991)
+- A model framework to establish information security initiatives for organizations
+- 3-dimension security model
+  - The foundational principles for protecting information systems
+  - The protection of information of each possible state
+  - The security measures used to protect the data
+
+## The Foundation
+| Principle | Definition | Methods |
+|---|---|---|
+| Confidentiality | Rules to prevent sensitive information/data from unauthorized access | - Data encryption<br>- Identity proofing<br>- Two factor authentication (TFA) |
+| Integrity | Protection from accidental or intentional modification of information | - Hash function / checksum |
+| Availability | Maintain authorized access and block unauthorized access | Maintenance of hardware & equipment; update operating system & software |
+
+## The Protection
+| State | Definition |
+|---|---|
+| Processing | Data is used actively in a system during an operation (read/write); update a data in database |
+| Storage | Data stored in memory/permanent device (SSD/HDD/USB) |
+| Transmission | Data travelling between information systems |
+
+## The Security Measures Used
+- Awareness, Training, Education: An authorized organization ensures its users/employees are knowledgeable about security threats and action for protection
+- Technology: Hardware and software based solutions to protect data and provide continuous monitoring and scanning
+  - Firewall: Monitors and filters network traffic.
+  - Antivirus: Detects, blocks, and removes malicious software.
+  - IDS: Detects suspicious network activities.
+  - VPN: Encrypts network connections and protects data.
+  - Encryption: Converts information into unreadable formats.
+  - Access Control: Restricts unauthorized system access.
+  - MFA: Adds additional layers of authentication.
+  - WAF: Protects web applications from malicious traffic.
+  - EDR: Monitors endpoints and detects security threats.
+  - SIEM: Collects and analyzes security event logs.
+  - DLP: Prevents unauthorized sharing of sensitive information.
+  - Proxy Server: Filters and controls network requests.
+  - Sandboxing: Isolates suspicious files and applications.
+  - NAC: Controls devices accessing organizational networks.
+  
+## Policy and Procedure
+- Foundational administrative control of an organization to manage security
+  - Incident response plan
+  - Best practices guidelines
+
+## Real-Life Events
+1. Elite gaming brand RAZER (August 2020) 
+  - 100,000 customer details exposed
+  - Misconfigured cloud cluster led to data leak and infrastructure segment exposure
+  - 3 weeks to contamination
+- cloud cluster (a group of linked servers providing data storage, databases, networking, and software through the Internet)
