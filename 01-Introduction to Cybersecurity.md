@@ -113,6 +113,8 @@
   - Incident response plan
   - Best practices guidelines
 
+![The McCumber Cube](<The McCumber Cube .png>)
+
 ## Real-Life Events
 1. Elite gaming brand RAZER (August 2020) 
   - 100,000 customer details exposed
