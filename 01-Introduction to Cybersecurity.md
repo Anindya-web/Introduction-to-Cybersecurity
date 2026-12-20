@@ -121,3 +121,26 @@
   - Misconfigured cloud cluster led to data leak and infrastructure segment exposure
   - 3 weeks to contamination
 - cloud cluster (a group of linked servers providing data storage, databases, networking, and software through the Internet)
+
+
+## The Persirai Botnet [2017]
+- IoT devices (Internet of Things)
+- 1,000 IP camera models targeted
+- 122,000 cameras hijacked
+- Attackers used Distributed Denial-of-Service (DDoS) attacks
+  - Injected a command that forced cameras to connect to a site to download and install malware
+  - Accessed open ports because owners were unaware of the risk
+  - Malware deleted itself to avoid detection after execution
+
+## Distributed Denial-of-Service (DDoS)
+- Multiple infected devices with malware flood the resources of a targeted system
+
+## Equifax Data Breach [2017]
+- Credit reporting agency based in the US
+- Attackers exploited a vulnerability in its web application
+- Attackers gained access to sensitive personal data
+- Equifax created a dedicated website with a security flaw
+  - Flaw: Equifax used a new domain name instead of an equifax.com subdomain
+  - Cybercriminals used the unauthorized website to create a clone and trick customers into providing personal information
+
+![Cybersecurity_Case_Studies](<Cybersecurity_Case_Studies.png>)
