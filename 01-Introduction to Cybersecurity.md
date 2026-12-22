@@ -144,3 +144,33 @@
   - Cybercriminals used the unauthorized website to create a clone and trick customers into providing personal information
 
 ![Cybersecurity_Case_Studies](<Cybersecurity_Case_Studies.png>)
+
+
+## Consequences of a Security Breach
+
+### Reputational Damage
+- Adversely affected by the breach, the customers must be notified
+- Customers may seek compensation
+- Customers may turn to a more reliable or secure competitor
+- Employees may choose to leave after a scandal
+
+## Vandalism
+- Post untrue information
+- Small edits to necessary info (tampering)
+- Damage credibility
+
+## Data Breach
+- Sensitive personal data is stolen
+- Cybercriminals make the data public or exploit it
+- They steal money or identity from individuals
+
+## Financial Impact
+- Suspend online activities by taking down digital identity like website, page, app, etc.
+- Company growth and expansion gets slower
+- Large fines or penalties
+
+## Intellectual Loss
+- Hackers can access confidential documents, trade secrets, and intellectual property
+- Seriously harm the organization's competitiveness
+
+Lab_1:[m1-lab-what-was-taken-filled.pdf](m1-lab-what-was-taken-filled.pdf)
