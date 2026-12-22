@@ -145,7 +145,7 @@
 
 ![Cybersecurity_Case_Studies](<Cybersecurity_Case_Studies.png>)
 
-
+# 1.3 LAB-1
 ## Consequences of a Security Breach
 
 ### Reputational Damage
