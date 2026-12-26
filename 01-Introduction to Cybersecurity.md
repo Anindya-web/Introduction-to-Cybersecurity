@@ -174,3 +174,64 @@
 - Seriously harm the organization's competitiveness
 
 Lab_1:[m1-lab-what-was-taken-filled.pdf](m1-lab-what-was-taken-filled.pdf)
+
+## 1.4 Cyber Attackers
+- Individuals or groups exploit vulnerabilities
+- Motive: personal or financial gain
+- Targets: credit cards, products, medical data, login credentials, security data, etc.
+
+## Types of Attackers
+### Amateurs (1990s)
+- Also called script kiddies
+- Inexperienced hackers
+- Use existing tools without understanding how the tools work
+- Some are curious, and some want to cause harm
+- Basic tool usage can still have devastating results
+
+### Hackers
+- Break into computer systems or networks
+- Classified as white, gray, or black hat
+
+#### White Hat Hackers
+- Break in to find weaknesses and improve security
+- Work with prior permission
+- Report results to the owner
+
+#### Gray Hat Hackers
+- Break into systems to find vulnerabilities
+- Report findings to the owner only if it suits their agenda
+- May publish vulnerabilities on the internet
+
+#### Black Hat Hackers
+- Exploit systems or networks
+- Use weaknesses for financial, personal, or geopolitical agenda
+
+### Organized Hackers
+- Groups of cybercriminals, hacktivists, terrorists, and state-sponsored hackers
+- Highly skilled
+- Offer cybercrime as a service
+
+#### Hacktivists
+- Make political statements about what they care about
+- Raise awareness about their interests
+
+#### State-Sponsored Attackers
+- Gather intelligence or commit sabotage for the government
+- Trained well by the government
+- Focus on specific goals that benefit the government
+
+![Types of Attackers](<Types of Attackers .png>)
+
+## Internal and External Threats
+### Internal Threats
+Accidental or intentional actions by employees, trusted persons, or contracted staff.
+- Mishandle confidential data
+- Connect malicious USB or media drive into the organization's system
+- Click malicious links, websites, or emails
+- Misconfigure the infrastructure or internal servers
+
+### External Threats
+Amateur or skilled attackers outside the organization.
+- Exploit vulnerabilities
+- Gain unauthorized access
+- Use social engineering to gain access to internal sensitive data
