@@ -235,3 +235,47 @@ Amateur or skilled attackers outside the organization.
 - Exploit vulnerabilities
 - Gain unauthorized access
 - Use social engineering to gain access to internal sensitive data
+
+
+# 1.5 Cyberwarfare
+- Use of technology to penetrate and attack another nation's computer systems and networks
+- Goal: cause damage or disrupt services; gain advantage over adversaries (nations or competitors)
+- Example: 1.Shutting down a power grid;
+           2.Disrupting factories and critical manufacturing operations;
+           3.Manipulating water treatment systems;
+           4.Disrupting online banking and financial transactions.
+### Real-Life Examples
+- Example: damaging nuclear centrifuges (Stuxnet, 2010)
+- Example: spreading malware worldwide (NotPetya, 2017)
+- Example: switching off electricity in Ukraine (2015)
+
+## How Cyberwarfare is used?
+### Gather Compromised Information and/or Defense Secrets
+- Steal defense secrets and technology information to close industrial and military gaps
+- Use compromised sensitive data to blackmail personnel in a foreign government
+
+### To Impact Another Nation's Infrastructure
+- A nation continuously invades another nation's infrastructure to cause disruption and chaos
+- Example: a cyber attack shuts down a major city's power grid
+- Consequences:
+  - Roads become congested
+  - Exchange of goods and services halts
+  - Patients cannot get emergency care
+  - Internet access is interrupted
+- Impact: severe disruption to the everyday life of ordinary citizens
+
+## Impact of Cyberwarfare
+- Destabilizes a nation
+- Disrupts its commerce
+- Causes citizens to lose faith and confidence in their government
+- Attacker never needs to physically enter the targeted country
+
+### Why It Matters
+- Cyberwarfare is a very serious issue with potentially devastating consequences
+- Attacks are becoming more widespread
+- Nations and governments need cybersecurity professionals to protect citizens and infrastructure
+
+
+# 1.6 Quiz
+  - 10 MCQ Questions
+  
