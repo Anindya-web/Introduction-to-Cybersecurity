@@ -3,7 +3,7 @@
 - Malicious code used to steal data, bypass access controls, or harm/compromise systems
 - Knowing its types and spread methods is key to containment and removal
 
-### Types of Malware
+## Types of Malware
 ### Spyware
 - Designed to track and spy on you
 - Monitors online activity and logs every keystroke to capture sensitive data, such as online banking details; passwords etc.
@@ -71,7 +71,6 @@ Regardless of the type of malware that infects a system have some common symptom
 - Programs turning off or reconfiguring themselves
 - Emails sent without your knowledge or consent
 
-
 # 2.2 Methods of Infiltration
 
 ## Social Engineering
@@ -79,3 +78,110 @@ Regardless of the type of malware that infects a system have some common symptom
 - Exploits willingness to help and personal weaknesses
 - Example: an attacker calls an authorized employee with an urgent problem that requires immediate network access
 - Appeals to vanity or greed, or invokes authority through name-dropping
+
+### Pretexting
+- A caller lies to get private data
+- Example: pretends to need your personal or financial data to confirm your identity
+
+### Tailgating
+- An attacker quickly follows an authorized person into a secure physical location
+
+### Quid Pro Quo
+- An attacker asks for personal information in exchange for something, such as a free gift
+
+## Denial-of-Service (DoS) Attack
+- A network attack that is simple to carry out, even for an unskilled attacker
+- Interrupts network service to users, devices, or applications
+- Considered as a major risk
+- Cause significant loss of time and money
+
+### Distributed DoS (DDoS) Attack
+- Similar to a DoS attack, but comes from multiple coordinated sources
+- Attacker builds a botnet of infected hosts called zombies, controlled by handler systems
+- Zombies constantly scan and infect more hosts, creating more zombies
+- When ready, the attacker instructs the handler systems to launch a DDoS attack
+
+## Botnet
+- A bot computer is infected by visiting an unsafe website or opening an infected email attachment or media file
+- A botnet is a group of bots connected through the internet, controlled by a malicious individual or group
+- Can have tens or hundreds of thousands of bots, usually controlled through a command and control server
+- Bots can distribute malware, launch DDoS attacks, send spam email, or run brute-force password attacks
+- Cybercriminals often rent botnets to third parties for malicious purposes
+- Organizations such as Cisco force network activity through botnet traffic filters to identify botnet locations
+
+### How the Cisco Botnet Filter Works ?
+1. Infected bots try to communicate with a command and control host on the internet
+2. The Cisco Firewall botnet filter detects traffic from devices infected with botnet code
+3. The cloud-based Cisco Security Intelligence Operations (SIO) service pushes updated filters to the firewall to match traffic from new known botnets
+4. Alerts notify Cisco's internal security team about infected devices generating malicious traffic, so they can prevent, mitigate, and remedy the infection
+
+
+## On-Path Attack
+- Intercepts or modifies communications between two devices (e.g., a web browser and a web server)
+- Goal: collect information or impersonate one of the devices
+- Also called a man-in-the-middle attack or man-in-the-mobile attack
+
+### Man-in-the-Middle (MitM) Attack
+- Cybercriminal takes control of a device without the user's knowledge
+- Intercepts and captures user information before it reaches its intended destination
+- Often used to steal financial information
+- Many types of malware have MitM capabilities
+
+### Man-in-the-Mobile (MitMo)
+- A variation of MitM that takes control of a user's mobile device
+- Infected device is instructed to send user-sensitive information to attackers
+- Example: ZeuS malware quietly captures two-step verification SMS messages
+
+## SEO Poisoning
+- Search engine optimization (SEO) improves a website so it appears higher in search engine results
+- SEO poisoning abuses this process to push malicious sites into search results
+- Search engines such as Google rank web pages by how relevant their content is to a search query
+- Attackers abuse popular search terms and use SEO to push malicious sites higher in search results
+- Goal: increase traffic to malicious sites that host malware or attempt social engineering
+
+## Wi-Fi Password Cracking
+- Brute-force attack: tests possible password combinations to guess a password
+- Network sniffing: listens in and captures packets to find unencrypted passwords
+- Encrypted passwords may still be revealed using a password cracking tool
+
+## Password Attacks
+- Username and password are the most popular way to authenticate to a website
+- Uncovering a password gives cybercriminals easy access to valuable information
+
+### Password Spraying
+- Tries a few common passwords across many accounts
+- Example: uses "Password123" with many usernames, then tries "qwerty" with the same accounts
+- Avoids frequent account lockouts, so the attacker stays undetected
+### Dictionary Attacks
+- Systematically tries every word in a dictionary or list of common words as a password
+- Goal: break into a password-protected account
+### Brute-Force Attacks
+- Simplest and most common way to access a password-protected site
+- Tries all possible combinations of letters, numbers, and symbols until the right password is found
+
+### Rainbow Attacks
+- Passwords are stored as hashed values (numerical values that uniquely identify data), not plain text
+- A rainbow table is a large dictionary of precomputed hashes and the passwords they came from
+- Unlike brute-force attacks, which calculate each hash, rainbow attacks compare the hash against the table
+- A match reveals the password used to create the hash
+
+### Traffic Interception
+- Unencrypted (plain text) passwords can be read by humans and machines that intercept communications
+- A password stored in clear, readable text can be read by anyone with access to the account or device, authorized or not
+
+## Cracking Times
+- Brute-force attacks try combinations until one matches
+- Attackers often use a word-list file (a text file of dictionary words)
+- Tools such as Ophcrack, L0phtCrack, THC Hydra, RainbowCrack, and Medusa try each word and common combinations
+- Complex passwords take much longer to guess
+
+## Advanced Persistent Threats (APTs)
+- Multi-phase, long-term, stealthy, and advanced operation against a specific target
+- Individual attackers usually lack the skill, resources, or persistence to carry out APTs
+- Well-funded; typically targets organizations or nations for business or political reasons
+- Main purpose: deploy customized malware on one or more target systems and remain undetected
+
+# 2.3 Security Vulnerability and Exploits
+- A security vulnerability is any software or hardware defect
+- An exploit is a program written to take advantage of a known vulnerability
+- Attackers use an exploit to gain access to a system, its data, or a specific resource
