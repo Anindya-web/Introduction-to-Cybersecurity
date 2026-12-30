@@ -115,7 +115,6 @@ Regardless of the type of malware that infects a system have some common symptom
 3. The cloud-based Cisco Security Intelligence Operations (SIO) service pushes updated filters to the firewall to match traffic from new known botnets
 4. Alerts notify Cisco's internal security team about infected devices generating malicious traffic, so they can prevent, mitigate, and remedy the infection
 
-
 ## On-Path Attack
 - Intercepts or modifies communications between two devices (e.g., a web browser and a web server)
 - Goal: collect information or impersonate one of the devices
@@ -132,22 +131,19 @@ Regardless of the type of malware that infects a system have some common symptom
 - Infected device is instructed to send user-sensitive information to attackers
 - Example: ZeuS malware quietly captures two-step verification SMS messages
 
-## SEO Poisoning
+### SEO Poisoning
 - Search engine optimization (SEO) improves a website so it appears higher in search engine results
 - SEO poisoning abuses this process to push malicious sites into search results
 - Search engines such as Google rank web pages by how relevant their content is to a search query
 - Attackers abuse popular search terms and use SEO to push malicious sites higher in search results
 - Goal: increase traffic to malicious sites that host malware or attempt social engineering
-
-## Wi-Fi Password Cracking
+### Wi-Fi Password Cracking
 - Brute-force attack: tests possible password combinations to guess a password
 - Network sniffing: listens in and captures packets to find unencrypted passwords
 - Encrypted passwords may still be revealed using a password cracking tool
-
-## Password Attacks
+### Password Attacks
 - Username and password are the most popular way to authenticate to a website
 - Uncovering a password gives cybercriminals easy access to valuable information
-
 ### Password Spraying
 - Tries a few common passwords across many accounts
 - Example: uses "Password123" with many usernames, then tries "qwerty" with the same accounts
@@ -158,24 +154,20 @@ Regardless of the type of malware that infects a system have some common symptom
 ### Brute-Force Attacks
 - Simplest and most common way to access a password-protected site
 - Tries all possible combinations of letters, numbers, and symbols until the right password is found
-
 ### Rainbow Attacks
 - Passwords are stored as hashed values (numerical values that uniquely identify data), not plain text
 - A rainbow table is a large dictionary of precomputed hashes and the passwords they came from
 - Unlike brute-force attacks, which calculate each hash, rainbow attacks compare the hash against the table
 - A match reveals the password used to create the hash
-
 ### Traffic Interception
 - Unencrypted (plain text) passwords can be read by humans and machines that intercept communications
 - A password stored in clear, readable text can be read by anyone with access to the account or device, authorized or not
-
-## Cracking Times
+### Cracking Times
 - Brute-force attacks try combinations until one matches
 - Attackers often use a word-list file (a text file of dictionary words)
 - Tools such as Ophcrack, L0phtCrack, THC Hydra, RainbowCrack, and Medusa try each word and common combinations
 - Complex passwords take much longer to guess
-
-## Advanced Persistent Threats (APTs)
+### Advanced Persistent Threats (APTs)
 - Multi-phase, long-term, stealthy, and advanced operation against a specific target
 - Individual attackers usually lack the skill, resources, or persistence to carry out APTs
 - Well-funded; typically targets organizations or nations for business or political reasons
