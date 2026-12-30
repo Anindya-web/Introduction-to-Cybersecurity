@@ -185,3 +185,89 @@ Regardless of the type of malware that infects a system have some common symptom
 - A security vulnerability is any software or hardware defect
 - An exploit is a program written to take advantage of a known vulnerability
 - Attackers use an exploit to gain access to a system, its data, or a specific resource
+
+### Hardware Vulnerabilities
+- Usually result from hardware design flaws
+- Example: RAM consists of closely packed capacitors (components that hold an electrical charge)
+- Changes to one capacitor can influence neighboring capacitors
+- Rowhammer exploit: repeatedly accessing (hammering) a row of memory triggers electrical interference that corrupts stored data
+
+### Meltdown and Spectre
+- Hardware flaws found by Google researchers, affecting almost all CPUs since 1995
+- Meltdown: lets attackers read all memory on a system
+- Spectre: lets attackers read data used by other applications
+- Attacks can run repeatedly with little risk of crashing the system
+- Mostly used in highly targeted attacks
+- Everyday users are protected by antivirus software and good physical security
+
+### Software Vulnerabilities
+- Usually introduced by errors in operating system or application code
+### SYNful Knock (2015)
+- Vulnerability found in Cisco Internetwork Operating System (IOS)
+- Lets attackers take control of enterprise-grade routers (e.g., legacy Cisco ISR routers)
+- Attackers monitor all network communication and infect other network devices
+- Introduced when an altered IOS version was installed on the routers
+- Prevention: verify the integrity of downloaded IOS images and limit physical access to authorized personnel only
+
+### Software Vulnerabilities Categories
+
+### Buffer Overflow
+- Data is written beyond the limits of a buffer (memory area allocated to an application)
+- Attacker can access memory used by other processes
+- Can cause a system crash, data compromise, or privilege escalation
+
+### Non-Validated Input
+- Programs receive input that may contain malicious content designed to force unintended behavior
+- Example: a malicious user crafts an image file with invalid dimensions, forcing the program to allocate buffers of wrong sizes
+
+### Race Conditions
+- Output depends on events happening in a specific order or at a specific time
+- Becomes a vulnerability when events do not occur in the correct order or at the proper time
+
+### Weaknesses in Security Practices
+- Protect systems and data with authentication, authorization, and encryption
+- Use security techniques and libraries that are already created, tested, and verified
+- Do not create your own security algorithms, as they likely introduce new vulnerabilities
+
+### Access Control Problems
+- Access control decides who can do what, from physical equipment access to file read or change permissions
+- Improper access controls create many security vulnerabilities
+- With physical access, an attacker can bypass the operating system and read data directly from the disk
+- Protect equipment by restricting physical access and using encryption
+
+### Software Updates
+- Goal: stay current and avoid exploitation of vulnerabilities
+- Microsoft, Apple, and other OS producers release patches and updates almost every day
+- Browsers, mobile apps, and web servers are also updated by their organizations
+- New vulnerabilities are discovered regularly, even after patching
+- Organizations use third-party security researchers or their own penetration testing teams to find and patch vulnerabilities before exploitation
+- Example: Google's Project Zero, a permanent team that finds software vulnerabilities ([Google security research](https://bugs.chromium.org/p/project-zero/issues/list?can=1&redir=1))
+
+  
+# 2.4 The Cybersecurity Landscape
+### Cryptocurrency
+- Digital money used to buy goods and services, secured by strong encryption
+- Banks, governments, and companies such as Microsoft and AT&T are adopting it
+  
+### How It Works
+- Owners keep their money in encrypted virtual wallets
+- Each transaction is recorded in a decentralized electronic ledger (blockchain)
+- Transactions offer a degree of anonymity and are self-managed, without third parties such as central banks or governments
+
+### Mining
+- Approximately every ten minutes, special computers collect the latest transaction data
+- They turn the transactions into mathematical puzzles to maintain confidentiality
+- Miners use high-end PCs to solve the puzzles and verify transactions
+- The verification process is technical and highly complex
+
+### Completing a Transaction
+- Once verified, the ledger is updated
+- The updated ledger is copied and sent worldwide to everyone in the blockchain network
+
+## Cryptojacking
+- An emerging threat that hides on a computer, phone, tablet, laptop, or server
+- Uses the device's resources to mine cryptocurrency without the user's consent or knowledge
+- Many victims do not know they were hacked until it is too late
+
+# 2.5 Quiz
+- 8 MCQ Questions
